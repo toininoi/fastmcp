@@ -1,7 +1,7 @@
 {
  "schema": "fastmcp-pbt-coverage/1",
- "generated_at": "2026-12-29T12:33:10+00:00",
- "source_commit": "1630ebd8afba36304826be991364d91db2cad672",
+ "generated_at": "2026-12-29T17:31:32+00:00",
+ "source_commit": "4fa1062f905589cee3e0f993e98622eb57f99079",
  "suite": {
   "status": "passed",
   "pytest_exit_code": 0,
@@ -19,7 +19,7 @@
    "tests/pbt/test_uri_template.py",
    "tests/pbt/test_webhook_signing.py"
   ],
-  "tests_reaching_fastmcp": 36
+  "tests_reaching_fastmcp": 37
  },
  "modules": [
   {
@@ -93,15 +93,15 @@
    "module": "fastmcp.apps.app",
    "path": "fastmcp_slim/fastmcp/apps/app.py",
    "public": true,
-   "statements": 103,
+   "statements": 111,
    "hit": 0,
-   "functions": 23,
+   "functions": 24,
    "functions_hit": 0,
    "symbols": [
     {
      "name": "FastMCPApp",
      "kind": "class",
-     "statements": 62,
+     "statements": 69,
      "hit": 0
     }
    ],
@@ -150,7 +150,7 @@
    "module": "fastmcp.apps.config",
    "path": "fastmcp_slim/fastmcp/apps/config.py",
    "public": true,
-   "statements": 33,
+   "statements": 43,
    "hit": 0,
    "functions": 4,
    "functions_hit": 0,
@@ -164,7 +164,7 @@
     {
      "name": "PrefabAppConfig",
      "kind": "class",
-     "statements": 13,
+     "statements": 23,
      "hit": 0
     },
     {
@@ -206,9 +206,9 @@
    "module": "fastmcp.apps.form",
    "path": "fastmcp_slim/fastmcp/apps/form.py",
    "public": true,
-   "statements": 48,
+   "statements": 56,
    "hit": 0,
-   "functions": 6,
+   "functions": 7,
    "functions_hit": 0,
    "symbols": [
     {
@@ -225,15 +225,15 @@
    "module": "fastmcp.apps.generative",
    "path": "fastmcp_slim/fastmcp/apps/generative.py",
    "public": true,
-   "statements": 50,
+   "statements": 66,
    "hit": 0,
-   "functions": 15,
+   "functions": 17,
    "functions_hit": 0,
    "symbols": [
     {
      "name": "GenerativeUI",
      "kind": "class",
-     "statements": 48,
+     "statements": 46,
      "hit": 0
     }
    ],
@@ -280,9 +280,9 @@
    "module": "fastmcp.cli.apps_dev_log",
    "path": "fastmcp_slim/fastmcp/cli/apps_dev_log.py",
    "public": false,
-   "statements": 85,
+   "statements": 89,
    "hit": 0,
-   "functions": 11,
+   "functions": 12,
    "functions_hit": 0,
    "symbols": [],
    "tests": 0,
@@ -292,7 +292,7 @@
    "module": "fastmcp.cli.apps_dev_security",
    "path": "fastmcp_slim/fastmcp/cli/apps_dev_security.py",
    "public": false,
-   "statements": 77,
+   "statements": 79,
    "hit": 0,
    "functions": 6,
    "functions_hit": 0,
@@ -328,9 +328,9 @@
    "module": "fastmcp.cli.cli",
    "path": "fastmcp_slim/fastmcp/cli/cli.py",
    "public": false,
-   "statements": 314,
+   "statements": 328,
    "hit": 0,
-   "functions": 9,
+   "functions": 11,
    "functions_hit": 0,
    "symbols": [],
    "tests": 0,
@@ -340,9 +340,9 @@
    "module": "fastmcp.cli.client",
    "path": "fastmcp_slim/fastmcp/cli/client.py",
    "public": false,
-   "statements": 478,
+   "statements": 544,
    "hit": 0,
-   "functions": 27,
+   "functions": 33,
    "functions_hit": 0,
    "symbols": [],
    "tests": 0,
@@ -448,7 +448,7 @@
    "module": "fastmcp.cli.discovery",
    "path": "fastmcp_slim/fastmcp/cli/discovery.py",
    "public": false,
-   "statements": 167,
+   "statements": 182,
    "hit": 0,
    "functions": 14,
    "functions_hit": 0,
@@ -460,9 +460,9 @@
    "module": "fastmcp.cli.generate",
    "path": "fastmcp_slim/fastmcp/cli/generate.py",
    "public": false,
-   "statements": 367,
+   "statements": 378,
    "hit": 0,
-   "functions": 22,
+   "functions": 24,
    "functions_hit": 0,
    "symbols": [],
    "tests": 0,
@@ -496,7 +496,19 @@
    "module": "fastmcp.cli.install.claude_desktop",
    "path": "fastmcp_slim/fastmcp/cli/install/claude_desktop.py",
    "public": false,
-   "statements": 52,
+   "statements": 41,
+   "hit": 0,
+   "functions": 3,
+   "functions_hit": 0,
+   "symbols": [],
+   "tests": 0,
+   "test_ids": []
+  },
+  {
+   "module": "fastmcp.cli.install.codex_cli",
+   "path": "fastmcp_slim/fastmcp/cli/install/codex_cli.py",
+   "public": false,
+   "statements": 34,
    "hit": 0,
    "functions": 3,
    "functions_hit": 0,
@@ -695,18 +707,37 @@
    "test_ids": []
   },
   {
+   "module": "fastmcp.client.auth.jwt_bearer",
+   "path": "fastmcp_slim/fastmcp/client/auth/jwt_bearer.py",
+   "public": true,
+   "statements": 13,
+   "hit": 0,
+   "functions": 3,
+   "functions_hit": 0,
+   "symbols": [
+    {
+     "name": "JWTBearerOAuthProvider",
+     "kind": "class",
+     "statements": 13,
+     "hit": 0
+    }
+   ],
+   "tests": 0,
+   "test_ids": []
+  },
+  {
    "module": "fastmcp.client.auth.oauth",
    "path": "fastmcp_slim/fastmcp/client/auth/oauth.py",
    "public": true,
-   "statements": 167,
+   "statements": 290,
    "hit": 0,
-   "functions": 23,
+   "functions": 39,
    "functions_hit": 0,
    "symbols": [
     {
      "name": "OAuth",
      "kind": "class",
-     "statements": 120,
+     "statements": 223,
      "hit": 0
     }
    ],
@@ -717,7 +748,7 @@
    "module": "fastmcp.client.caching",
    "path": "fastmcp_slim/fastmcp/client/caching.py",
    "public": true,
-   "statements": 51,
+   "statements": 55,
    "hit": 0,
    "functions": 8,
    "functions_hit": 0,
@@ -725,7 +756,7 @@
     {
      "name": "KeyValueResponseCacheStore",
      "kind": "class",
-     "statements": 42,
+     "statements": 46,
      "hit": 0
     }
    ],
@@ -736,16 +767,16 @@
    "module": "fastmcp.client.client",
    "path": "fastmcp_slim/fastmcp/client/client.py",
    "public": true,
-   "statements": 422,
-   "hit": 186,
+   "statements": 435,
+   "hit": 194,
    "functions": 51,
    "functions_hit": 24,
    "symbols": [
     {
      "name": "Client",
      "kind": "class",
-     "statements": 401,
-     "hit": 174
+     "statements": 414,
+     "hit": 182
     }
    ],
    "tests": 8,
@@ -764,9 +795,9 @@
    "module": "fastmcp.client.dependencies",
    "path": "fastmcp_slim/fastmcp/client/dependencies.py",
    "public": false,
-   "statements": 9,
+   "statements": 15,
    "hit": 0,
-   "functions": 3,
+   "functions": 4,
    "functions_hit": 0,
    "symbols": [],
    "tests": 0,
@@ -825,7 +856,7 @@
    "module": "fastmcp.client.group",
    "path": "fastmcp_slim/fastmcp/client/group.py",
    "public": true,
-   "statements": 120,
+   "statements": 123,
    "hit": 0,
    "functions": 22,
    "functions_hit": 0,
@@ -833,7 +864,7 @@
     {
      "name": "ClientGroup",
      "kind": "class",
-     "statements": 115,
+     "statements": 118,
      "hit": 0
     }
    ],
@@ -920,9 +951,9 @@
    "path": "fastmcp_slim/fastmcp/client/mixins/resources.py",
    "public": false,
    "statements": 69,
-   "hit": 41,
+   "hit": 58,
    "functions": 9,
-   "functions_hit": 6,
+   "functions_hit": 9,
    "symbols": [],
    "tests": 4,
    "test_ids": [
@@ -948,8 +979,8 @@
    "module": "fastmcp.client.mixins.tools",
    "path": "fastmcp_slim/fastmcp/client/mixins/tools.py",
    "public": false,
-   "statements": 95,
-   "hit": 79,
+   "statements": 99,
+   "hit": 81,
    "functions": 9,
    "functions_hit": 9,
    "symbols": [],
@@ -1045,7 +1076,7 @@
    "module": "fastmcp.client.sampling.handlers.anthropic",
    "path": "fastmcp_slim/fastmcp/client/sampling/handlers/anthropic.py",
    "public": true,
-   "statements": 140,
+   "statements": 139,
    "hit": 0,
    "functions": 12,
    "functions_hit": 0,
@@ -1053,7 +1084,7 @@
     {
      "name": "AnthropicSamplingHandler",
      "kind": "class",
-     "statements": 119,
+     "statements": 116,
      "hit": 0
     }
    ],
@@ -1083,7 +1114,7 @@
    "module": "fastmcp.client.sampling.handlers.openai",
    "path": "fastmcp_slim/fastmcp/client/sampling/handlers/openai.py",
    "public": true,
-   "statements": 171,
+   "statements": 175,
    "hit": 0,
    "functions": 13,
    "functions_hit": 0,
@@ -1091,7 +1122,7 @@
     {
      "name": "OpenAISamplingHandler",
      "kind": "class",
-     "statements": 150,
+     "statements": 151,
      "hit": 0
     }
    ],
@@ -1135,9 +1166,9 @@
    "module": "fastmcp.client.transports.base",
    "path": "fastmcp_slim/fastmcp/client/transports/base.py",
    "public": false,
-   "statements": 27,
-   "hit": 18,
-   "functions": 10,
+   "statements": 31,
+   "hit": 19,
+   "functions": 11,
    "functions_hit": 4,
    "symbols": [],
    "tests": 8,
@@ -1156,9 +1187,9 @@
    "module": "fastmcp.client.transports.config",
    "path": "fastmcp_slim/fastmcp/client/transports/config.py",
    "public": false,
-   "statements": 130,
+   "statements": 136,
    "hit": 0,
-   "functions": 10,
+   "functions": 11,
    "functions_hit": 0,
    "symbols": [],
    "tests": 0,
@@ -1168,15 +1199,15 @@
    "module": "fastmcp.client.transports.http",
    "path": "fastmcp_slim/fastmcp/client/transports/http.py",
    "public": true,
-   "statements": 67,
+   "statements": 68,
    "hit": 0,
-   "functions": 9,
+   "functions": 10,
    "functions_hit": 0,
    "symbols": [
     {
      "name": "StreamableHttpTransport",
      "kind": "class",
-     "statements": 67,
+     "statements": 68,
      "hit": 0
     }
    ],
@@ -1517,6 +1548,37 @@
    "test_ids": []
   },
   {
+   "module": "fastmcp.experimental.auth",
+   "path": "fastmcp_slim/fastmcp/experimental/auth/__init__.py",
+   "public": true,
+   "statements": 0,
+   "hit": 0,
+   "functions": 0,
+   "functions_hit": 0,
+   "symbols": [],
+   "tests": 0,
+   "test_ids": []
+  },
+  {
+   "module": "fastmcp.experimental.auth.workload_grant",
+   "path": "fastmcp_slim/fastmcp/experimental/auth/workload_grant.py",
+   "public": true,
+   "statements": 12,
+   "hit": 0,
+   "functions": 3,
+   "functions_hit": 0,
+   "symbols": [
+    {
+     "name": "WorkloadGrant",
+     "kind": "class",
+     "statements": 6,
+     "hit": 0
+    }
+   ],
+   "tests": 0,
+   "test_ids": []
+  },
+  {
    "module": "fastmcp.experimental.client",
    "path": "fastmcp_slim/fastmcp/experimental/client/__init__.py",
    "public": false,
@@ -1563,15 +1625,15 @@
    "module": "fastmcp.experimental.transforms.code_mode",
    "path": "fastmcp_slim/fastmcp/experimental/transforms/code_mode.py",
    "public": true,
-   "statements": 234,
+   "statements": 289,
    "hit": 0,
-   "functions": 36,
+   "functions": 43,
    "functions_hit": 0,
    "symbols": [
     {
      "name": "CodeMode",
      "kind": "class",
-     "statements": 58,
+     "statements": 101,
      "hit": 0
     },
     {
@@ -1637,7 +1699,7 @@
    "module": "fastmcp.mcp_config",
    "path": "fastmcp_slim/fastmcp/mcp_config.py",
    "public": false,
-   "statements": 82,
+   "statements": 95,
    "hit": 0,
    "functions": 16,
    "functions_hit": 0,
@@ -1661,10 +1723,10 @@
    "module": "fastmcp.prompts.base",
    "path": "fastmcp_slim/fastmcp/prompts/base.py",
    "public": true,
-   "statements": 45,
-   "hit": 28,
-   "functions": 12,
-   "functions_hit": 10,
+   "statements": 51,
+   "hit": 34,
+   "functions": 14,
+   "functions_hit": 12,
    "symbols": [
     {
      "name": "Message",
@@ -1675,8 +1737,8 @@
     {
      "name": "Prompt",
      "kind": "class",
-     "statements": 24,
-     "hit": 12
+     "statements": 30,
+     "hit": 18
     },
     {
      "name": "PromptResult",
@@ -1813,21 +1875,22 @@
    "module": "fastmcp.resources.template",
    "path": "fastmcp_slim/fastmcp/resources/template.py",
    "public": true,
-   "statements": 312,
-   "hit": 235,
-   "functions": 34,
-   "functions_hit": 25,
+   "statements": 632,
+   "hit": 539,
+   "functions": 55,
+   "functions_hit": 46,
    "symbols": [
     {
      "name": "ResourceTemplate",
      "kind": "class",
-     "statements": 30,
+     "statements": 31,
      "hit": 19
     }
    ],
-   "tests": 3,
+   "tests": 4,
    "test_ids": [
     "tests/pbt/test_resource_read.py::test_read_roundtrip",
+    "tests/pbt/test_uri_template.py::test_linear_matcher_agrees_with_regex",
     "tests/pbt/test_uri_template.py::test_reexpand",
     "tests/pbt/test_uri_template.py::test_roundtrip"
    ]
@@ -1836,7 +1899,7 @@
    "module": "fastmcp.resources.types",
    "path": "fastmcp_slim/fastmcp/resources/types.py",
    "public": true,
-   "statements": 41,
+   "statements": 43,
    "hit": 0,
    "functions": 11,
    "functions_hit": 0,
@@ -1856,7 +1919,7 @@
     {
      "name": "HttpResource",
      "kind": "class",
-     "statements": 4,
+     "statements": 6,
      "hit": 0
     },
     {
@@ -1904,9 +1967,9 @@
    "module": "fastmcp.server.auth.auth",
    "path": "fastmcp_slim/fastmcp/server/auth/auth.py",
    "public": true,
-   "statements": 330,
+   "statements": 365,
    "hit": 24,
-   "functions": 36,
+   "functions": 42,
    "functions_hit": 4,
    "symbols": [
     {
@@ -1943,9 +2006,9 @@
    "module": "fastmcp.server.auth.cimd",
    "path": "fastmcp_slim/fastmcp/server/auth/cimd.py",
    "public": false,
-   "statements": 260,
-   "hit": 49,
-   "functions": 21,
+   "statements": 264,
+   "hit": 50,
+   "functions": 22,
    "functions_hit": 5,
    "symbols": [],
    "tests": 3,
@@ -1983,15 +2046,15 @@
    "module": "fastmcp.server.auth.identity_assertion",
    "path": "fastmcp_slim/fastmcp/server/auth/identity_assertion.py",
    "public": true,
-   "statements": 166,
+   "statements": 175,
    "hit": 0,
-   "functions": 15,
+   "functions": 18,
    "functions_hit": 0,
    "symbols": [
     {
      "name": "IdentityAssertion",
      "kind": "class",
-     "statements": 16,
+     "statements": 0,
      "hit": 0
     }
    ],
@@ -2066,16 +2129,16 @@
    "module": "fastmcp.server.auth.oauth_proxy.proxy",
    "path": "fastmcp_slim/fastmcp/server/auth/oauth_proxy/proxy.py",
    "public": true,
-   "statements": 773,
-   "hit": 272,
-   "functions": 40,
-   "functions_hit": 20,
+   "statements": 828,
+   "hit": 303,
+   "functions": 41,
+   "functions_hit": 23,
    "symbols": [
     {
      "name": "OAuthProxy",
      "kind": "class",
-     "statements": 751,
-     "hit": 272
+     "statements": 806,
+     "hit": 303
     }
    ],
    "tests": 1,
@@ -2101,7 +2164,7 @@
    "module": "fastmcp.server.auth.oauth_proxy.ui",
    "path": "fastmcp_slim/fastmcp/server/auth/oauth_proxy/ui.py",
    "public": false,
-   "statements": 36,
+   "statements": 39,
    "hit": 0,
    "functions": 2,
    "functions_hit": 0,
@@ -2178,14 +2241,39 @@
    "test_ids": []
   },
   {
+   "module": "fastmcp.server.auth.providers.authplane",
+   "path": "fastmcp_slim/fastmcp/server/auth/providers/authplane.py",
+   "public": true,
+   "statements": 24,
+   "hit": 0,
+   "functions": 3,
+   "functions_hit": 0,
+   "symbols": [
+    {
+     "name": "AuthplaneAuthProvider",
+     "kind": "class",
+     "statements": 19,
+     "hit": 0
+    }
+   ],
+   "tests": 0,
+   "test_ids": []
+  },
+  {
    "module": "fastmcp.server.auth.providers.aws",
    "path": "fastmcp_slim/fastmcp/server/auth/providers/aws.py",
    "public": true,
-   "statements": 23,
+   "statements": 46,
    "hit": 0,
-   "functions": 4,
+   "functions": 9,
    "functions_hit": 0,
    "symbols": [
+    {
+     "name": "AWSCognitoMCPProvider",
+     "kind": "class",
+     "statements": 19,
+     "hit": 0
+    },
     {
      "name": "AWSCognitoProvider",
      "kind": "class",
@@ -2388,15 +2476,15 @@
    "module": "fastmcp.server.auth.providers.jwt",
    "path": "fastmcp_slim/fastmcp/server/auth/providers/jwt.py",
    "public": true,
-   "statements": 241,
+   "statements": 254,
    "hit": 0,
-   "functions": 18,
+   "functions": 20,
    "functions_hit": 0,
    "symbols": [
     {
      "name": "JWTVerifier",
      "kind": "class",
-     "statements": 179,
+     "statements": 192,
      "hit": 0
     },
     {
@@ -2540,7 +2628,7 @@
    "path": "fastmcp_slim/fastmcp/server/auth/redirect_validation.py",
    "public": false,
    "statements": 165,
-   "hit": 129,
+   "hit": 127,
    "functions": 16,
    "functions_hit": 15,
    "symbols": [],
@@ -2606,16 +2694,16 @@
    "module": "fastmcp.server.context",
    "path": "fastmcp_slim/fastmcp/server/context.py",
    "public": true,
-   "statements": 272,
-   "hit": 102,
-   "functions": 51,
-   "functions_hit": 16,
+   "statements": 290,
+   "hit": 111,
+   "functions": 53,
+   "functions_hit": 17,
    "symbols": [
     {
      "name": "Context",
      "kind": "class",
-     "statements": 249,
-     "hit": 102
+     "statements": 264,
+     "hit": 111
     }
    ],
    "tests": 11,
@@ -2634,10 +2722,10 @@
    "module": "fastmcp.server.dependencies",
    "path": "fastmcp_slim/fastmcp/server/dependencies.py",
    "public": true,
-   "statements": 368,
-   "hit": 178,
-   "functions": 61,
-   "functions_hit": 19,
+   "statements": 432,
+   "hit": 185,
+   "functions": 67,
+   "functions_hit": 21,
    "symbols": [
     {
      "name": "CurrentAccessToken",
@@ -2734,10 +2822,10 @@
    "module": "fastmcp.server.elicitation",
    "path": "fastmcp_slim/fastmcp/server/elicitation.py",
    "public": true,
-   "statements": 164,
-   "hit": 107,
-   "functions": 19,
-   "functions_hit": 17,
+   "statements": 168,
+   "hit": 110,
+   "functions": 20,
+   "functions_hit": 18,
    "symbols": [
     {
      "name": "AcceptedElicitation",
@@ -2787,7 +2875,7 @@
    "module": "fastmcp.server.extensions",
    "path": "fastmcp_slim/fastmcp/server/extensions.py",
    "public": true,
-   "statements": 69,
+   "statements": 72,
    "hit": 18,
    "functions": 20,
    "functions_hit": 2,
@@ -2821,9 +2909,9 @@
    "module": "fastmcp.server.http",
    "path": "fastmcp_slim/fastmcp/server/http.py",
    "public": false,
-   "statements": 250,
+   "statements": 267,
    "hit": 0,
-   "functions": 36,
+   "functions": 41,
    "functions_hit": 0,
    "symbols": [],
    "tests": 0,
@@ -2891,33 +2979,38 @@
    "module": "fastmcp.server.middleware.authorization",
    "path": "fastmcp_slim/fastmcp/server/middleware/authorization.py",
    "public": true,
-   "statements": 182,
-   "hit": 116,
-   "functions": 12,
-   "functions_hit": 10,
+   "statements": 212,
+   "hit": 139,
+   "functions": 16,
+   "functions_hit": 14,
    "symbols": [
     {
      "name": "AuthMiddleware",
      "kind": "class",
-     "statements": 166,
-     "hit": 109
+     "statements": 186,
+     "hit": 125
     }
    ],
-   "tests": 3,
+   "tests": 11,
    "test_ids": [
+    "tests/pbt/test_components_machine.py::TestComponents::runTest",
+    "tests/pbt/test_elicitation.py::test_the_server_gets_what_the_user_chose",
     "tests/pbt/test_middleware.py::test_a_cached_server_answers_like_an_uncached_one",
     "tests/pbt/test_middleware.py::test_a_denial_names_every_scope_the_chain_still_needs",
-    "tests/pbt/test_middleware.py::test_listing_and_calling_agree"
+    "tests/pbt/test_middleware.py::test_listing_and_calling_agree",
+    "tests/pbt/test_middleware.py::test_sliding_window_admits_no_more_than_its_max",
+    "tests/pbt/test_middleware.py::test_token_bucket_admits_no_more_than_burst_plus_rate",
+    "tests/pbt/test_openapi.py::test_openapi_tool_sends_described_request"
    ]
   },
   {
    "module": "fastmcp.server.middleware.caching",
    "path": "fastmcp_slim/fastmcp/server/middleware/caching.py",
    "public": true,
-   "statements": 138,
-   "hit": 109,
-   "functions": 26,
-   "functions_hit": 23,
+   "statements": 183,
+   "hit": 144,
+   "functions": 30,
+   "functions_hit": 27,
    "symbols": [
     {
      "name": "CallToolSettings",
@@ -2940,8 +3033,8 @@
     {
      "name": "ResponseCachingMiddleware",
      "kind": "class",
-     "statements": 99,
-     "hit": 77
+     "statements": 110,
+     "hit": 86
     }
    ],
    "tests": 1,
@@ -3191,7 +3284,7 @@
    "module": "fastmcp.server.mixins.extensions",
    "path": "fastmcp_slim/fastmcp/server/mixins/extensions.py",
    "public": false,
-   "statements": 90,
+   "statements": 91,
    "hit": 22,
    "functions": 7,
    "functions_hit": 5,
@@ -3212,10 +3305,10 @@
    "module": "fastmcp.server.mixins.lifespan",
    "path": "fastmcp_slim/fastmcp/server/mixins/lifespan.py",
    "public": false,
-   "statements": 78,
-   "hit": 71,
-   "functions": 6,
-   "functions_hit": 5,
+   "statements": 92,
+   "hit": 82,
+   "functions": 8,
+   "functions_hit": 6,
    "symbols": [],
    "tests": 8,
    "test_ids": [
@@ -3233,10 +3326,10 @@
    "module": "fastmcp.server.mixins.mcp_operations",
    "path": "fastmcp_slim/fastmcp/server/mixins/mcp_operations.py",
    "public": false,
-   "statements": 140,
-   "hit": 85,
-   "functions": 14,
-   "functions_hit": 9,
+   "statements": 172,
+   "hit": 92,
+   "functions": 15,
+   "functions_hit": 10,
    "symbols": [],
    "tests": 11,
    "test_ids": [
@@ -3254,9 +3347,9 @@
    "module": "fastmcp.server.mixins.transport",
    "path": "fastmcp_slim/fastmcp/server/mixins/transport.py",
    "public": false,
-   "statements": 83,
+   "statements": 120,
    "hit": 0,
-   "functions": 11,
+   "functions": 15,
    "functions_hit": 0,
    "symbols": [],
    "tests": 0,
@@ -3283,12 +3376,11 @@
    "functions": 7,
    "functions_hit": 2,
    "symbols": [],
-   "tests": 6,
+   "tests": 5,
    "test_ids": [
     "tests/pbt/test_components_machine.py::TestComponents::runTest",
     "tests/pbt/test_middleware.py::test_a_cached_server_answers_like_an_uncached_one",
     "tests/pbt/test_middleware.py::test_a_denial_names_every_scope_the_chain_still_needs",
-    "tests/pbt/test_middleware.py::test_listing_and_calling_agree",
     "tests/pbt/test_resource_read.py::test_read_roundtrip",
     "tests/pbt/test_tool_transform.py::test_transformed_tool_matches_model"
    ]
@@ -3318,16 +3410,16 @@
    "module": "fastmcp.server.providers.base",
    "path": "fastmcp_slim/fastmcp/server/providers/base.py",
    "public": true,
-   "statements": 163,
-   "hit": 76,
+   "statements": 167,
+   "hit": 77,
    "functions": 41,
    "functions_hit": 25,
    "symbols": [
     {
      "name": "Provider",
      "kind": "class",
-     "statements": 144,
-     "hit": 72
+     "statements": 148,
+     "hit": 73
     }
    ],
    "tests": 11,
@@ -3346,8 +3438,8 @@
    "module": "fastmcp.server.providers.fastmcp_provider",
    "path": "fastmcp_slim/fastmcp/server/providers/fastmcp_provider.py",
    "public": true,
-   "statements": 113,
-   "hit": 72,
+   "statements": 118,
+   "hit": 76,
    "functions": 35,
    "functions_hit": 26,
    "symbols": [
@@ -3478,16 +3570,16 @@
    "module": "fastmcp.server.providers.local_provider.local_provider",
    "path": "fastmcp_slim/fastmcp/server/providers/local_provider/local_provider.py",
    "public": true,
-   "statements": 113,
-   "hit": 96,
-   "functions": 18,
-   "functions_hit": 17,
+   "statements": 122,
+   "hit": 102,
+   "functions": 21,
+   "functions_hit": 19,
    "symbols": [
     {
      "name": "LocalProvider",
      "kind": "class",
-     "statements": 113,
-     "hit": 96
+     "statements": 122,
+     "hit": 102
     }
    ],
    "tests": 11,
@@ -3518,15 +3610,15 @@
    "module": "fastmcp.server.providers.openapi.components",
    "path": "fastmcp_slim/fastmcp/server/providers/openapi/components.py",
    "public": true,
-   "statements": 156,
-   "hit": 39,
-   "functions": 17,
-   "functions_hit": 7,
+   "statements": 202,
+   "hit": 46,
+   "functions": 24,
+   "functions_hit": 10,
    "symbols": [
     {
      "name": "OpenAPIResource",
      "kind": "class",
-     "statements": 21,
+     "statements": 26,
      "hit": 0
     },
     {
@@ -3538,8 +3630,8 @@
     {
      "name": "OpenAPITool",
      "kind": "class",
-     "statements": 39,
-     "hit": 25
+     "statements": 57,
+     "hit": 32
     }
    ],
    "tests": 2,
@@ -3552,16 +3644,16 @@
    "module": "fastmcp.server.providers.openapi.provider",
    "path": "fastmcp_slim/fastmcp/server/providers/openapi/provider.py",
    "public": true,
-   "statements": 155,
-   "hit": 56,
+   "statements": 159,
+   "hit": 58,
    "functions": 18,
    "functions_hit": 9,
    "symbols": [
     {
      "name": "OpenAPIProvider",
      "kind": "class",
-     "statements": 154,
-     "hit": 55
+     "statements": 158,
+     "hit": 57
     }
    ],
    "tests": 2,
@@ -3623,9 +3715,9 @@
    "module": "fastmcp.server.providers.prefab_synthesis",
    "path": "fastmcp_slim/fastmcp/server/providers/prefab_synthesis.py",
    "public": false,
-   "statements": 150,
-   "hit": 25,
-   "functions": 11,
+   "statements": 170,
+   "hit": 26,
+   "functions": 12,
    "functions_hit": 4,
    "symbols": [],
    "tests": 9,
@@ -3644,22 +3736,22 @@
    "module": "fastmcp.server.providers.proxy",
    "path": "fastmcp_slim/fastmcp/server/providers/proxy.py",
    "public": true,
-   "statements": 622,
-   "hit": 214,
-   "functions": 98,
-   "functions_hit": 40,
+   "statements": 707,
+   "hit": 288,
+   "functions": 109,
+   "functions_hit": 51,
    "symbols": [
     {
      "name": "FastMCPProxy",
      "kind": "class",
-     "statements": 17,
+     "statements": 19,
      "hit": 0
     },
     {
      "name": "ProxyClient",
      "kind": "class",
-     "statements": 57,
-     "hit": 47
+     "statements": 70,
+     "hit": 60
     },
     {
      "name": "ProxyMetadataMiddleware",
@@ -3670,8 +3762,8 @@
     {
      "name": "ProxyProvider",
      "kind": "class",
-     "statements": 148,
-     "hit": 75
+     "statements": 168,
+     "hit": 112
     }
    ],
    "tests": 1,
@@ -3768,9 +3860,9 @@
    "path": "fastmcp_slim/fastmcp/server/providers/wrapped_provider.py",
    "public": false,
    "statements": 22,
-   "hit": 17,
+   "hit": 18,
    "functions": 17,
-   "functions_hit": 12,
+   "functions_hit": 13,
    "symbols": [],
    "tests": 1,
    "test_ids": [
@@ -3781,16 +3873,16 @@
    "module": "fastmcp.server.server",
    "path": "fastmcp_slim/fastmcp/server/server.py",
    "public": true,
-   "statements": 625,
-   "hit": 379,
-   "functions": 81,
-   "functions_hit": 52,
+   "statements": 691,
+   "hit": 425,
+   "functions": 94,
+   "functions_hit": 64,
    "symbols": [
     {
      "name": "FastMCP",
      "kind": "class",
-     "statements": 544,
-     "hit": 327
+     "statements": 608,
+     "hit": 368
     },
     {
      "name": "create_proxy",
@@ -3827,8 +3919,8 @@
    "module": "fastmcp.server.sessions",
    "path": "fastmcp_slim/fastmcp/server/sessions.py",
    "public": true,
-   "statements": 102,
-   "hit": 20,
+   "statements": 108,
+   "hit": 25,
    "functions": 29,
    "functions_hit": 3,
    "symbols": [
@@ -3867,8 +3959,8 @@
    "module": "fastmcp.server.telemetry",
    "path": "fastmcp_slim/fastmcp/server/telemetry.py",
    "public": false,
-   "statements": 144,
-   "hit": 98,
+   "statements": 165,
+   "hit": 106,
    "functions": 11,
    "functions_hit": 10,
    "symbols": [],
@@ -3915,9 +4007,9 @@
    "module": "fastmcp.server.transforms.catalog",
    "path": "fastmcp_slim/fastmcp/server/transforms/catalog.py",
    "public": false,
-   "statements": 36,
+   "statements": 34,
    "hit": 0,
-   "functions": 13,
+   "functions": 14,
    "functions_hit": 0,
    "symbols": [],
    "tests": 0,
@@ -3927,16 +4019,16 @@
    "module": "fastmcp.server.transforms.namespace",
    "path": "fastmcp_slim/fastmcp/server/transforms/namespace.py",
    "public": true,
-   "statements": 58,
-   "hit": 51,
-   "functions": 15,
-   "functions_hit": 14,
+   "statements": 62,
+   "hit": 54,
+   "functions": 16,
+   "functions_hit": 15,
    "symbols": [
     {
      "name": "Namespace",
      "kind": "class",
-     "statements": 58,
-     "hit": 51
+     "statements": 62,
+     "hit": 54
     }
    ],
    "tests": 1,
@@ -3998,9 +4090,9 @@
    "module": "fastmcp.server.transforms.search.base",
    "path": "fastmcp_slim/fastmcp/server/transforms/search/base.py",
    "public": true,
-   "statements": 164,
+   "statements": 182,
    "hit": 0,
-   "functions": 21,
+   "functions": 22,
    "functions_hit": 0,
    "symbols": [
     {
@@ -4017,9 +4109,9 @@
    "module": "fastmcp.server.transforms.search.bm25",
    "path": "fastmcp_slim/fastmcp/server/transforms/search/bm25.py",
    "public": true,
-   "statements": 64,
+   "statements": 69,
    "hit": 0,
-   "functions": 9,
+   "functions": 10,
    "functions_hit": 0,
    "symbols": [
     {
@@ -4055,16 +4147,16 @@
    "module": "fastmcp.server.transforms.tool_transform",
    "path": "fastmcp_slim/fastmcp/server/transforms/tool_transform.py",
    "public": true,
-   "statements": 53,
-   "hit": 41,
+   "statements": 44,
+   "hit": 35,
    "functions": 5,
    "functions_hit": 4,
    "symbols": [
     {
      "name": "ToolTransform",
      "kind": "class",
-     "statements": 53,
-     "hit": 41
+     "statements": 44,
+     "hit": 35
     }
    ],
    "tests": 1,
@@ -4095,7 +4187,7 @@
    "module": "fastmcp.server.transforms.visibility",
    "path": "fastmcp_slim/fastmcp/server/transforms/visibility.py",
    "public": true,
-   "statements": 140,
+   "statements": 138,
    "hit": 79,
    "functions": 22,
    "functions_hit": 17,
@@ -4128,7 +4220,7 @@
    "functions": 4,
    "functions_hit": 2,
    "symbols": [],
-   "tests": 36,
+   "tests": 37,
    "test_ids": [
     "tests/pbt/test_auth_url_guards.py::test_a_match_lands_on_the_patterns_host",
     "tests/pbt/test_auth_url_guards.py::test_an_exact_pattern_matches_only_itself",
@@ -4192,9 +4284,9 @@
    "module": "fastmcp.skills._routing",
    "path": "fastmcp_slim/fastmcp/skills/_routing.py",
    "public": false,
-   "statements": 9,
+   "statements": 26,
    "hit": 0,
-   "functions": 2,
+   "functions": 4,
    "functions_hit": 0,
    "symbols": [],
    "tests": 0,
@@ -4271,7 +4363,7 @@
    "module": "fastmcp.skills.provider",
    "path": "fastmcp_slim/fastmcp/skills/provider.py",
    "public": true,
-   "statements": 182,
+   "statements": 188,
    "hit": 0,
    "functions": 40,
    "functions_hit": 0,
@@ -4291,7 +4383,7 @@
     {
      "name": "SkillManifestProvider",
      "kind": "class",
-     "statements": 40,
+     "statements": 46,
      "hit": 0
     },
     {
@@ -4308,9 +4400,9 @@
    "module": "fastmcp.skills.skill",
    "path": "fastmcp_slim/fastmcp/skills/skill.py",
    "public": true,
-   "statements": 138,
+   "statements": 145,
    "hit": 0,
-   "functions": 30,
+   "functions": 31,
    "functions_hit": 0,
    "symbols": [
     {
@@ -4333,9 +4425,9 @@
    "module": "fastmcp.telemetry",
    "path": "fastmcp_slim/fastmcp/telemetry.py",
    "public": true,
-   "statements": 57,
-   "hit": 24,
-   "functions": 10,
+   "statements": 59,
+   "hit": 21,
+   "functions": 11,
    "functions_hit": 5,
    "symbols": [
     {
@@ -4379,9 +4471,9 @@
    "module": "fastmcp.tools.base",
    "path": "fastmcp_slim/fastmcp/tools/base.py",
    "public": true,
-   "statements": 170,
-   "hit": 85,
-   "functions": 29,
+   "statements": 198,
+   "hit": 86,
+   "functions": 31,
    "functions_hit": 19,
    "symbols": [
     {
@@ -4393,7 +4485,7 @@
     {
      "name": "Tool",
      "kind": "class",
-     "statements": 72,
+     "statements": 73,
      "hit": 45
     },
     {
@@ -4414,6 +4506,31 @@
     "tests/pbt/test_middleware.py::test_token_bucket_admits_no_more_than_burst_plus_rate",
     "tests/pbt/test_openapi.py::test_openapi_tool_sends_described_request"
    ]
+  },
+  {
+   "module": "fastmcp.tools.feedback",
+   "path": "fastmcp_slim/fastmcp/tools/feedback.py",
+   "public": true,
+   "statements": 9,
+   "hit": 0,
+   "functions": 2,
+   "functions_hit": 0,
+   "symbols": [
+    {
+     "name": "FeedbackReport",
+     "kind": "class",
+     "statements": 0,
+     "hit": 0
+    },
+    {
+     "name": "create_feedback_tool",
+     "kind": "function",
+     "statements": 9,
+     "hit": 0
+    }
+   ],
+   "tests": 0,
+   "test_ids": []
   },
   {
    "module": "fastmcp.tools.function_parsing",
@@ -4440,10 +4557,10 @@
    "module": "fastmcp.tools.function_tool",
    "path": "fastmcp_slim/fastmcp/tools/function_tool.py",
    "public": true,
-   "statements": 158,
-   "hit": 85,
+   "statements": 169,
+   "hit": 97,
    "functions": 17,
-   "functions_hit": 12,
+   "functions_hit": 13,
    "symbols": [
     {
      "name": "tool",
@@ -4468,10 +4585,10 @@
    "module": "fastmcp.tools.tool_transform",
    "path": "fastmcp_slim/fastmcp/tools/tool_transform.py",
    "public": true,
-   "statements": 364,
-   "hit": 152,
-   "functions": 22,
-   "functions_hit": 9,
+   "statements": 369,
+   "hit": 159,
+   "functions": 26,
+   "functions_hit": 11,
    "symbols": [
     {
      "name": "ArgTransform",
@@ -4649,10 +4766,10 @@
    "module": "fastmcp.utilities.components",
    "path": "fastmcp_slim/fastmcp/utilities/components.py",
    "public": false,
-   "statements": 66,
-   "hit": 40,
-   "functions": 14,
-   "functions_hit": 8,
+   "statements": 75,
+   "hit": 42,
+   "functions": 15,
+   "functions_hit": 9,
    "symbols": [],
    "tests": 11,
    "test_ids": [
@@ -4670,9 +4787,9 @@
    "module": "fastmcp.utilities.docstring_parsing",
    "path": "fastmcp_slim/fastmcp/utilities/docstring_parsing.py",
    "public": false,
-   "statements": 25,
+   "statements": 34,
    "hit": 3,
-   "functions": 1,
+   "functions": 2,
    "functions_hit": 1,
    "symbols": [],
    "tests": 8,
@@ -4692,9 +4809,9 @@
    "path": "fastmcp_slim/fastmcp/utilities/exceptions.py",
    "public": false,
    "statements": 19,
-   "hit": 7,
+   "hit": 2,
    "functions": 8,
-   "functions_hit": 5,
+   "functions_hit": 1,
    "symbols": [],
    "tests": 8,
    "test_ids": [
@@ -4712,9 +4829,9 @@
    "module": "fastmcp.utilities.http",
    "path": "fastmcp_slim/fastmcp/utilities/http.py",
    "public": false,
-   "statements": 4,
+   "statements": 5,
    "hit": 0,
-   "functions": 1,
+   "functions": 2,
    "functions_hit": 0,
    "symbols": [],
    "tests": 0,
@@ -4736,10 +4853,10 @@
    "module": "fastmcp.utilities.json_schema",
    "path": "fastmcp_slim/fastmcp/utilities/json_schema.py",
    "public": false,
-   "statements": 346,
-   "hit": 235,
-   "functions": 21,
-   "functions_hit": 18,
+   "statements": 403,
+   "hit": 257,
+   "functions": 25,
+   "functions_hit": 21,
    "symbols": [],
    "tests": 14,
    "test_ids": [
@@ -4757,10 +4874,10 @@
    "module": "fastmcp.utilities.json_schema_type",
    "path": "fastmcp_slim/fastmcp/utilities/json_schema_type.py",
    "public": false,
-   "statements": 638,
-   "hit": 444,
-   "functions": 59,
-   "functions_hit": 47,
+   "statements": 791,
+   "hit": 475,
+   "functions": 71,
+   "functions_hit": 53,
    "symbols": [],
    "tests": 8,
    "test_ids": [
@@ -4809,11 +4926,10 @@
      "hit": 2
     }
    ],
-   "tests": 7,
+   "tests": 6,
    "test_ids": [
     "tests/pbt/test_auth_url_guards.py::test_cache_headers_never_break_a_fetch",
     "tests/pbt/test_auth_url_guards.py::test_document_scopes_never_widen_the_servers",
-    "tests/pbt/test_components_machine.py::TestComponents::runTest",
     "tests/pbt/test_middleware.py::test_a_cached_server_answers_like_an_uncached_one",
     "tests/pbt/test_middleware.py::test_listing_and_calling_agree",
     "tests/pbt/test_oauth_proxy_machine.py::TestOAuthProxy::runTest",
@@ -4872,9 +4988,9 @@
    "module": "fastmcp.utilities.mcp_server_config.v1.environments.uv",
    "path": "fastmcp_slim/fastmcp/utilities/mcp_server_config/v1/environments/uv.py",
    "public": false,
-   "statements": 74,
+   "statements": 79,
    "hit": 0,
-   "functions": 3,
+   "functions": 4,
    "functions_hit": 0,
    "symbols": [],
    "tests": 0,
@@ -4884,9 +5000,9 @@
    "module": "fastmcp.utilities.mcp_server_config.v1.mcp_server_config",
    "path": "fastmcp_slim/fastmcp/utilities/mcp_server_config/v1/mcp_server_config.py",
    "public": false,
-   "statements": 93,
+   "statements": 96,
    "hit": 0,
-   "functions": 15,
+   "functions": 16,
    "functions_hit": 0,
    "symbols": [],
    "tests": 0,
@@ -4947,6 +5063,26 @@
    ]
   },
   {
+   "module": "fastmcp.utilities.nonfinite",
+   "path": "fastmcp_slim/fastmcp/utilities/nonfinite.py",
+   "public": false,
+   "statements": 18,
+   "hit": 15,
+   "functions": 2,
+   "functions_hit": 2,
+   "symbols": [],
+   "tests": 7,
+   "test_ids": [
+    "tests/pbt/test_components_machine.py::TestComponents::runTest",
+    "tests/pbt/test_elicitation.py::test_the_server_gets_what_the_user_chose",
+    "tests/pbt/test_middleware.py::test_a_cached_server_answers_like_an_uncached_one",
+    "tests/pbt/test_middleware.py::test_listing_and_calling_agree",
+    "tests/pbt/test_openapi.py::test_openapi_tool_sends_described_request",
+    "tests/pbt/test_openapi_params.py::test_each_parameter_reaches_the_backend_as_sent",
+    "tests/pbt/test_tool_transform.py::test_transformed_tool_matches_model"
+   ]
+  },
+  {
    "module": "fastmcp.utilities.openapi",
    "path": "fastmcp_slim/fastmcp/utilities/openapi/__init__.py",
    "public": true,
@@ -4962,10 +5098,10 @@
    "module": "fastmcp.utilities.openapi.director",
    "path": "fastmcp_slim/fastmcp/utilities/openapi/director.py",
    "public": false,
-   "statements": 373,
-   "hit": 202,
-   "functions": 26,
-   "functions_hit": 16,
+   "statements": 496,
+   "hit": 260,
+   "functions": 35,
+   "functions_hit": 25,
    "symbols": [],
    "tests": 2,
    "test_ids": [
@@ -4989,10 +5125,10 @@
    "module": "fastmcp.utilities.openapi.json_schema_converter",
    "path": "fastmcp_slim/fastmcp/utilities/openapi/json_schema_converter.py",
    "public": false,
-   "statements": 140,
+   "statements": 142,
    "hit": 25,
-   "functions": 13,
-   "functions_hit": 5,
+   "functions": 14,
+   "functions_hit": 6,
    "symbols": [],
    "tests": 2,
    "test_ids": [
@@ -5023,10 +5159,10 @@
    "module": "fastmcp.utilities.openapi.parser",
    "path": "fastmcp_slim/fastmcp/utilities/openapi/parser.py",
    "public": false,
-   "statements": 350,
-   "hit": 155,
-   "functions": 17,
-   "functions_hit": 15,
+   "statements": 355,
+   "hit": 154,
+   "functions": 16,
+   "functions_hit": 14,
    "symbols": [],
    "tests": 2,
    "test_ids": [
@@ -5038,10 +5174,10 @@
    "module": "fastmcp.utilities.openapi.schemas",
    "path": "fastmcp_slim/fastmcp/utilities/openapi/schemas.py",
    "public": false,
-   "statements": 457,
-   "hit": 132,
-   "functions": 20,
-   "functions_hit": 8,
+   "statements": 593,
+   "hit": 160,
+   "functions": 28,
+   "functions_hit": 13,
    "symbols": [],
    "tests": 2,
    "test_ids": [
@@ -5073,10 +5209,10 @@
    "module": "fastmcp.utilities.prefab",
    "path": "fastmcp_slim/fastmcp/utilities/prefab.py",
    "public": false,
-   "statements": 25,
-   "hit": 9,
+   "statements": 27,
+   "hit": 11,
    "functions": 7,
-   "functions_hit": 4,
+   "functions_hit": 5,
    "symbols": [],
    "tests": 10,
    "test_ids": [
@@ -5158,7 +5294,7 @@
      "hit": 0
     }
    ],
-   "tests": 36,
+   "tests": 37,
    "test_ids": [
     "tests/pbt/test_auth_url_guards.py::test_a_match_lands_on_the_patterns_host",
     "tests/pbt/test_auth_url_guards.py::test_an_exact_pattern_matches_only_itself",
@@ -5207,10 +5343,10 @@
    "module": "fastmcp.utilities.types",
    "path": "fastmcp_slim/fastmcp/utilities/types.py",
    "public": true,
-   "statements": 202,
-   "hit": 32,
-   "functions": 20,
-   "functions_hit": 6,
+   "statements": 235,
+   "hit": 48,
+   "functions": 23,
+   "functions_hit": 9,
    "symbols": [
     {
      "name": "Audio",
@@ -5271,8 +5407,8 @@
    "module": "fastmcp.utilities.versions",
    "path": "fastmcp_slim/fastmcp/utilities/versions.py",
    "public": true,
-   "statements": 93,
-   "hit": 44,
+   "statements": 104,
+   "hit": 55,
    "functions": 13,
    "functions_hit": 7,
    "symbols": [
