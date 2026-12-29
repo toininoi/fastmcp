@@ -1,27 +1,23 @@
 # FastMCP maintenance status
 
-As of 2026-12-29T13:05:47Z. Generated twice a day by [maintenance-status](https://github.com/PrefectHQ/fastmcp/actions/workflows/maintenance-status.yml); machine-readable as [status.json](status.json). How the project is run: [Development guide](https://github.com/PrefectHQ/fastmcp/blob/main/docs/development/contributing.mdx#maintenance-and-automation).
+As of 2026-12-29T17:31:57Z. Generated twice a day by [maintenance-status](https://github.com/PrefectHQ/fastmcp/actions/workflows/maintenance-status.yml); machine-readable as [status.json](status.json). How the project is run: [Development guide](https://github.com/PrefectHQ/fastmcp/blob/main/docs/development/contributing.mdx#maintenance-and-automation).
 
 | automation | state | last ok | runs on | cadence |
 |---|---|---|---|---|
-| [issue-link gate](https://github.com/PrefectHQ/fastmcp/actions/workflows/require-issue-link.yml) | ok | 2026-12-29 | github-actions | on each external PR change and each issue assignment |
-| [labeling](https://github.com/PrefectHQ/fastmcp/actions/workflows/marvin-label-triage.yml) | off | 2026-11-18 | github-actions | on each new issue or PR |
-| [PR type labels](https://github.com/PrefectHQ/fastmcp/actions/workflows/label-pr-type.yml) | off | 2026-12-29 | github-actions | on each new or edited PR |
-| [issue type labels](https://github.com/PrefectHQ/fastmcp/actions/workflows/label-issue-type.yml) | off | 2026-12-29 | github-actions | on each new issue |
-| [duplicate detection](https://github.com/PrefectHQ/fastmcp/actions/workflows/marvin-dedupe-issues.yml) | off | 2026-11-18 | github-actions | on each new issue |
-| [auto-close](https://github.com/PrefectHQ/fastmcp/actions/workflows/auto-close-duplicates.yml) | off | 2026-12-24 | github-actions | daily |
-| [CI failure analysis](https://github.com/PrefectHQ/fastmcp/actions/workflows/marvin-test-failure.yml) | off | 2026-11-18 | github-actions | after each failed PR run |
-| [maintainer commands](https://github.com/PrefectHQ/fastmcp/actions/workflows/marvin-comment-on-issue.yml) | off | 2026-12-29 | github-actions | on a maintainer's comment |
+| [issue-link gate](https://github.com/PrefectHQ/fastmcp/actions/workflows/require-issue-link.yml) | ok | 2026-12-29 | github-actions | on each external PR change and issue assignment, plus hourly |
+| [contributor CI approval](https://github.com/PrefectHQ/fastmcp/actions/workflows/approve-contributor-ci.yml) | ok | 2026-12-29 | github-actions | every 30 minutes |
+| [labels and format](https://github.com/PrefectHQ/fastmcp/actions/workflows/label.yml) | ok | 2026-12-29 | github-actions | on each new or edited issue or PR |
+| [unanswered issues](https://github.com/PrefectHQ/fastmcp/actions/workflows/close-unanswered-issues.yml) | ok | 2026-12-29 | github-actions | daily, and on replies to issues it closed |
 | [upgrade checks](https://github.com/PrefectHQ/fastmcp/actions/workflows/run-upgrade-checks.yml) | ok | 2026-12-29 | github-actions | nightly |
 | [release publishing](https://github.com/PrefectHQ/fastmcp/actions/workflows/publish-fastmcp-slim.yml) | ok | 2026-12-28 | github-actions | on each release |
 | [docs deploy](https://github.com/PrefectHQ/fastmcp/actions/workflows/deploy-docs.yml) | ok | 2026-12-28 | github-actions | on each docs publication |
-| [contributor queue](https://github.com/PrefectHQ/fastmcp/pulls?q=is%3Apr+is%3Aopen+label%3Amissing-issue-link) | ok | 2026-12-29 | github-actions | twice daily |
+| [contributor queue](https://github.com/PrefectHQ/fastmcp/pulls?q=is%3Apr+is%3Aclosed+is%3Aunmerged+label%3Amissing-issue-link+closed%3A%3E%3D2026-12-23) | ok | 2026-12-29 | github-actions | twice daily |
 
-**Contributor queue:** 0 PRs waiting on assignment; the oldest has waited 0 days, and 0 have waited more than a week.
+**Contributor queue:** the issue-link gate closed 70 PRs in the last 7 days that are still closed.
 
 **Needs a maintainer's judgment:**
 
-- whether to assign an external contributor, which reopens their gated PR
+- whether to assign an external contributor, unless triage already did because its reviewer accepted their gate-closed fix
 - merging, and marking agent-opened draft PRs ready
 - changes to documented behavior or compatibility, and any API addition
 - cutting a release, and its title and notes
